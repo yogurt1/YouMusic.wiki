@@ -1,6 +1,6 @@
 # Roadmap
 
- - [] Basic UI
- - [] Search video
- - [] Import playlist
- - [] Share
+ - [ ] Basic UI
+ - [ ] Search video
+ - [ ] Import playlist
+ - [ ] Share
